@@ -1,0 +1,11 @@
+[project]
+name = "myblog"
+version = "1.0.0"
+description = "Personalized Django blog application"
+authors = [
+    {name = "Zachary", email = "zachary@example.com"}
+]
+
+[build-system]
+requires = ["setuptools>=42", "wheel"]
+build-backend = "setuptools.build_meta"
